@@ -22,6 +22,7 @@ The original target was 3×; submissions from the later 6× policy are marked in
 | [findingpolly](findingpolly-benchmark.md) | — | — | — | 6× | Compile Error | 1 |
 | [freebiesdistribution](freebiesdistribution-benchmark.md) | 0.05 s | 1 | 9.4× | 3× | Speed win | 1 |
 | [hackenbushredblue](hackenbushredblue-benchmark.md) | — | — | — | 6× | Run Time Error | 1 |
+| [islandurbanism](islandurbanism-benchmark.md) | 0.06 s | 1 | 14.2× | 6× | Speed win | 1 |
 | [jeopardisedjourney](jeopardisedjourney-benchmark.md) | 0.06 s | 1 | 18× | 3× | Speed win | 1 |
 | [jewelheist](jewelheist-benchmark.md) | 0.15 s | 1 | 4.8× | 3× | Speed win | 1 |
 | [kingdomofhamsters](kingdomofhamsters-benchmark.md) | 0.03 s | 1 | 15.7× | 3× | Speed win | 1 |
