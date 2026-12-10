@@ -8,7 +8,7 @@ times, not matched-hardware reruns. Ranks are per problem, not account ranks.
 ## Kattis attempt 1
 
 - UTC start: 2026-12-10T18:45:41+00:00; verdict/rank observation finished 2026-12-10T18:46:06+00:00.
-- Verdict: Accepted.
+- Verdict: Accepted. Speed target: 3×.
 - Source SHA-256: `7b0a52ffe2c7b9ec5fe584e7269d66da4d368ed2e6b1d4fb6cd36b2828b5ddbe`.
 - Test cases reported: 34/34.
 - Judge runtime: 0.19 s.
