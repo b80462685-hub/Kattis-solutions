@@ -10,6 +10,7 @@ The original target was 3×; submissions from the later 6× policy are marked in
 | [assemblyline](assemblyline-benchmark.md) | 0.13 s | 1 | 4.92× | 3× | Speed win | 1 |
 | [birdsandbread](birdsandbread-benchmark.md) | 0.05 s | 1 | 5.2× | 3× | Speed win | 1 |
 | [blockregionloading](blockregionloading-benchmark.md) | 0.25 s | 1 | 3.12× | 3× | Speed win | 1 |
+| [cleaningrobot](cleaningrobot-benchmark.md) | 0.10 s | 1 | 5.3× | 6× | Below target | 1 |
 | [collection](collection-benchmark.md) | 0.18 s | 1 | 4.11× | 3× | Speed win | 1 |
 | [correctingcheeseburgers](correctingcheeseburgers-benchmark.md) | 0.02 s | 1 | 19× | 6× | Speed win | 1 |
 | [curupira](curupira-benchmark.md) | 0.02 s | 1 | 13.5× | 6× | Speed win | 1 |
