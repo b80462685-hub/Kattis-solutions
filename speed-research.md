@@ -29,6 +29,7 @@ The original target was 3×; submissions from the later 6× policy are marked in
 | [navigation](navigation-benchmark.md) | 0.19 s | 1 | 3.47× | 3× | Speed win | 1 |
 | [numbermagic](numbermagic-benchmark.md) | 0.02 s | 1 | 14× | 6× | Speed win | 1 |
 | [shadowline](shadowline-benchmark.md) | 0.05 s | 1 | 10.8× | 3× | Speed win | 1 |
+| [template](template-benchmark.md) | 0.24 s | 1 | 1.42× | 6× | Below target | 1 |
 | [templemaze](templemaze-benchmark.md) | 0.03 s | 1 | 19.3× | 3× | Speed win | 1 |
 | [theline](theline-benchmark.md) | 0.26 s | 1 | 4.19× | 3× | Speed win | 1 |
 | [treevalidator](treevalidator-benchmark.md) | 0.08 s | 1 | 5.87× | 6× | Below target | 1 |
