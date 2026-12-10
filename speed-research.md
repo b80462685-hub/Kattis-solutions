@@ -19,6 +19,7 @@ The original target was 3×; submissions from the later 6× policy are marked in
 | [eightgon](eightgon-benchmark.md) | 0.05 s | 1 | 11× | 3× | Speed win | 1 |
 | [fastforward](fastforward-benchmark.md) | 0.05 s | 1 | 7.4× | 6× | Speed win | 1 |
 | [fence](fence-benchmark.md) | 0.01 s | 1 | 27× | 6× | Speed win | 1 |
+| [findingpolly](findingpolly-benchmark.md) | — | — | — | 6× | Compile Error | 1 |
 | [freebiesdistribution](freebiesdistribution-benchmark.md) | 0.05 s | 1 | 9.4× | 3× | Speed win | 1 |
 | [jeopardisedjourney](jeopardisedjourney-benchmark.md) | 0.06 s | 1 | 18× | 3× | Speed win | 1 |
 | [jewelheist](jewelheist-benchmark.md) | 0.15 s | 1 | 4.8× | 3× | Speed win | 1 |
