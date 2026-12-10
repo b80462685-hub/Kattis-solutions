@@ -14,6 +14,7 @@ The original target was 3×; submissions from the later 6× policy are marked in
 | [correctingcheeseburgers](correctingcheeseburgers-benchmark.md) | 0.02 s | 1 | 19× | 6× | Speed win | 1 |
 | [curupira](curupira-benchmark.md) | 0.02 s | 1 | 13.5× | 6× | Speed win | 1 |
 | [eightgon](eightgon-benchmark.md) | 0.05 s | 1 | 11× | 3× | Speed win | 1 |
+| [fastforward](fastforward-benchmark.md) | 0.05 s | 1 | 7.4× | 6× | Speed win | 1 |
 | [fence](fence-benchmark.md) | 0.01 s | 1 | 27× | 6× | Speed win | 1 |
 | [freebiesdistribution](freebiesdistribution-benchmark.md) | 0.05 s | 1 | 9.4× | 3× | Speed win | 1 |
 | [jeopardisedjourney](jeopardisedjourney-benchmark.md) | 0.06 s | 1 | 18× | 3× | Speed win | 1 |
