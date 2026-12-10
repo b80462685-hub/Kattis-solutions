@@ -8,3 +8,6 @@ A speed win means runtime #1 and at least 3× vs the post-submission runner-up.
 | --- | ---: | ---: | ---: | ---: |
 | [assemblyline](assemblyline-benchmark.md) | 0.13 s | 1 | 4.92× | 1 |
 | [birdsandbread](birdsandbread-benchmark.md) | 0.05 s | 1 | 5.2× | 1 |
+| [jewelheist](jewelheist-benchmark.md) | 0.15 s | 1 | 4.8× | 1 |
+| [navigation](navigation-benchmark.md) | 0.19 s | 1 | 3.47× | 1 |
+| [theline](theline-benchmark.md) | 0.26 s | 1 | 4.19× | 1 |
