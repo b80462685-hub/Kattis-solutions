@@ -11,6 +11,7 @@ The original target was 3×; submissions from the later 6× policy are marked in
 | [birdsandbread](birdsandbread-benchmark.md) | 0.05 s | 1 | 5.2× | 3× | Speed win | 1 |
 | [blockregionloading](blockregionloading-benchmark.md) | 0.25 s | 1 | 3.12× | 3× | Speed win | 1 |
 | [collection](collection-benchmark.md) | 0.18 s | 1 | 4.11× | 3× | Speed win | 1 |
+| [correctingcheeseburgers](correctingcheeseburgers-benchmark.md) | 0.02 s | 1 | 19× | 6× | Speed win | 1 |
 | [curupira](curupira-benchmark.md) | 0.02 s | 1 | 13.5× | 6× | Speed win | 1 |
 | [eightgon](eightgon-benchmark.md) | 0.05 s | 1 | 11× | 3× | Speed win | 1 |
 | [freebiesdistribution](freebiesdistribution-benchmark.md) | 0.05 s | 1 | 9.4× | 3× | Speed win | 1 |
