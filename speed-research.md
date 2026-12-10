@@ -5,20 +5,21 @@ judging times are rounded and not controlled reruns on matched hardware.
 A speed win means runtime #1 and the per-attempt target versus the post-submission runner-up.
 The original target was 3×; submissions from the later 6× policy are marked individually.
 
-| Problem | Best accepted | Runtime rank | Speedup vs runner-up | Attempts |
-| --- | ---: | ---: | ---: | ---: |
-| [assemblyline](assemblyline-benchmark.md) | 0.13 s | 1 | 4.92× | 1 |
-| [birdsandbread](birdsandbread-benchmark.md) | 0.05 s | 1 | 5.2× | 1 |
-| [blockregionloading](blockregionloading-benchmark.md) | 0.25 s | 1 | 3.12× | 1 |
-| [collection](collection-benchmark.md) | 0.18 s | 1 | 4.11× | 1 |
-| [eightgon](eightgon-benchmark.md) | 0.05 s | 1 | 11× | 1 |
-| [freebiesdistribution](freebiesdistribution-benchmark.md) | 0.05 s | 1 | 9.4× | 1 |
-| [jeopardisedjourney](jeopardisedjourney-benchmark.md) | 0.06 s | 1 | 18× | 1 |
-| [jewelheist](jewelheist-benchmark.md) | 0.15 s | 1 | 4.8× | 1 |
-| [kingdomofhamsters](kingdomofhamsters-benchmark.md) | 0.03 s | 1 | 15.7× | 1 |
-| [mallescape](mallescape-benchmark.md) | 0.07 s | 1 | 3.71× | 1 |
-| [myrtunnlarna](myrtunnlarna-benchmark.md) | 0.07 s | 1 | 3.43× | 1 |
-| [navigation](navigation-benchmark.md) | 0.19 s | 1 | 3.47× | 1 |
-| [shadowline](shadowline-benchmark.md) | 0.05 s | 1 | 10.8× | 1 |
-| [templemaze](templemaze-benchmark.md) | 0.03 s | 1 | 19.3× | 1 |
-| [theline](theline-benchmark.md) | 0.26 s | 1 | 4.19× | 1 |
+| Problem | Best accepted | Runtime rank | Speedup vs runner-up | Target | Outcome | Attempts |
+| --- | ---: | ---: | ---: | ---: | --- | ---: |
+| [assemblyline](assemblyline-benchmark.md) | 0.13 s | 1 | 4.92× | 3× | Speed win | 1 |
+| [birdsandbread](birdsandbread-benchmark.md) | 0.05 s | 1 | 5.2× | 3× | Speed win | 1 |
+| [blockregionloading](blockregionloading-benchmark.md) | 0.25 s | 1 | 3.12× | 3× | Speed win | 1 |
+| [collection](collection-benchmark.md) | 0.18 s | 1 | 4.11× | 3× | Speed win | 1 |
+| [eightgon](eightgon-benchmark.md) | 0.05 s | 1 | 11× | 3× | Speed win | 1 |
+| [freebiesdistribution](freebiesdistribution-benchmark.md) | 0.05 s | 1 | 9.4× | 3× | Speed win | 1 |
+| [jeopardisedjourney](jeopardisedjourney-benchmark.md) | 0.06 s | 1 | 18× | 3× | Speed win | 1 |
+| [jewelheist](jewelheist-benchmark.md) | 0.15 s | 1 | 4.8× | 3× | Speed win | 1 |
+| [kingdomofhamsters](kingdomofhamsters-benchmark.md) | 0.03 s | 1 | 15.7× | 3× | Speed win | 1 |
+| [mallescape](mallescape-benchmark.md) | 0.07 s | 1 | 3.71× | 3× | Speed win | 1 |
+| [myrtunnlarna](myrtunnlarna-benchmark.md) | 0.07 s | 1 | 3.43× | 3× | Speed win | 1 |
+| [navigation](navigation-benchmark.md) | 0.19 s | 1 | 3.47× | 3× | Speed win | 1 |
+| [shadowline](shadowline-benchmark.md) | 0.05 s | 1 | 10.8× | 3× | Speed win | 1 |
+| [templemaze](templemaze-benchmark.md) | 0.03 s | 1 | 19.3× | 3× | Speed win | 1 |
+| [theline](theline-benchmark.md) | 0.26 s | 1 | 4.19× | 3× | Speed win | 1 |
+| [treevalidator](treevalidator-benchmark.md) | 0.08 s | 1 | 5.87× | 6× | Below target | 1 |
