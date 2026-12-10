@@ -16,6 +16,7 @@ The original target was 3×; submissions from the later 6× policy are marked in
 | [jeopardisedjourney](jeopardisedjourney-benchmark.md) | 0.06 s | 1 | 18× | 3× | Speed win | 1 |
 | [jewelheist](jewelheist-benchmark.md) | 0.15 s | 1 | 4.8× | 3× | Speed win | 1 |
 | [kingdomofhamsters](kingdomofhamsters-benchmark.md) | 0.03 s | 1 | 15.7× | 3× | Speed win | 1 |
+| [longexposure](longexposure-benchmark.md) | 0.01 s | 1 | 37× | 6× | Speed win | 1 |
 | [mallescape](mallescape-benchmark.md) | 0.07 s | 1 | 3.71× | 3× | Speed win | 1 |
 | [myrtunnlarna](myrtunnlarna-benchmark.md) | 0.07 s | 1 | 3.43× | 3× | Speed win | 1 |
 | [navigation](navigation-benchmark.md) | 0.19 s | 1 | 3.47× | 3× | Speed win | 1 |
