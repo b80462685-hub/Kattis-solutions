@@ -32,6 +32,7 @@ The original target was 3×; submissions from the later 6× policy are marked in
 | [dividingkingdom](dividingkingdom-benchmark.md) | 0.04 s | 1 | 8.5× | 6× | Speed win | 1 |
 | [drillsergeant](drillsergeant-benchmark.md) | 0.04 s | 1 | 7× | 6× | Speed win | 1 |
 | [economicinequality](economicinequality-benchmark.md) | 0.02 s | 1 | 16× | 6× | Speed win | 1 |
+| [editstepladders](editstepladders-benchmark.md) | 0.02 s | 1 | 10.5× | 6× | Speed win | 1 |
 | [eightgon](eightgon-benchmark.md) | 0.05 s | 1 | 11× | 3× | Speed win | 1 |
 | [engaging](engaging-benchmark.md) | 0.12 s | 1 | 2.33× | 6× | Below target | 1 |
 | [fairandsquare](fairandsquare-benchmark.md) | 0.01 s | 1 | 22× | 6× | Speed win | 1 |
