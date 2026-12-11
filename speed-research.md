@@ -112,6 +112,7 @@ The original target was 3×; submissions from the later 6× policy are marked in
 | [theline](solutions/batch-01/theline-benchmark.md) | 0.26 s | 1 | 4.19× | 3× | Speed win | 1 |
 | [thepointofnoreturn](solutions/batch-03/thepointofnoreturn-benchmark.md) | 0.09 s | 1 | 4× | 6× | Below target | 1 |
 | [thief](solutions/batch-03/thief-benchmark.md) | 0.05 s | 1 | 10.8× | 6× | Speed win | 1 |
+| [tiles](solutions/batch-06/tiles-benchmark.md) | 0.02 s | 1 | 8× | 6× | Speed win | 1 |
 | [toursdesalesforce](solutions/batch-02/toursdesalesforce-benchmark.md) | 0.01 s | 1 | 36× | 6× | Speed win | 1 |
 | [trainline](solutions/batch-03/trainline-benchmark.md) | 0.04 s | 1 | 8.25× | 6× | Speed win | 1 |
 | [treevalidator](solutions/batch-01/treevalidator-benchmark.md) | 0.08 s | 1 | 5.87× | 6× | Below target | 1 |
