@@ -17,6 +17,7 @@ The original target was 3×; submissions from the later 6× policy are marked in
 | [collection](collection-benchmark.md) | 0.18 s | 1 | 4.11× | 3× | Speed win | 1 |
 | [cookiecutter2](cookiecutter2-benchmark.md) | 0.35 s | 1 | 3× | 6× | Below target | 1 |
 | [correctingcheeseburgers](correctingcheeseburgers-benchmark.md) | 0.02 s | 1 | 19× | 6× | Speed win | 1 |
+| [countingtrees](countingtrees-benchmark.md) | 0.03 s | 1 | 8.67× | 6× | Speed win | 1 |
 | [curupira](curupira-benchmark.md) | 0.02 s | 1 | 13.5× | 6× | Speed win | 1 |
 | [deliverydelays](deliverydelays-benchmark.md) | 0.00 s | 1 | — | 6× | Accepted; no verified win | 1 |
 | [dividingkingdom](dividingkingdom-benchmark.md) | 0.04 s | 1 | 8.5× | 6× | Speed win | 1 |
