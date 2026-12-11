@@ -22,6 +22,7 @@ The original target was 3×; submissions from the later 6× policy are marked in
 | [cliques](cliques-benchmark.md) | 0.01 s | 1 | 20× | 6× | Speed win | 1 |
 | [collection](collection-benchmark.md) | 0.18 s | 1 | 4.11× | 3× | Speed win | 1 |
 | [colosseumoffools](colosseumoffools-benchmark.md) | 0.04 s | 1 | 11× | 6× | Speed win | 1 |
+| [connectedcaves](connectedcaves-benchmark.md) | 0.02 s | 1 | 13× | 6× | Speed win | 1 |
 | [connectingcomputers](connectingcomputers-benchmark.md) | 0.02 s | 1 | 11× | 6× | Speed win | 1 |
 | [cookiecutter2](cookiecutter2-benchmark.md) | 0.35 s | 1 | 3× | 6× | Below target | 1 |
 | [correctingcheeseburgers](correctingcheeseburgers-benchmark.md) | 0.02 s | 1 | 19× | 6× | Speed win | 1 |
