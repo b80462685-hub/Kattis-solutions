@@ -49,6 +49,7 @@ The original target was 3×; submissions from the later 6× policy are marked in
 | [navigation](navigation-benchmark.md) | 0.19 s | 1 | 3.47× | 3× | Speed win | 1 |
 | [nearinglondon](nearinglondon-benchmark.md) | 0.05 s | 1 | 10.6× | 6× | Speed win | 1 |
 | [numbermagic](numbermagic-benchmark.md) | 0.02 s | 1 | 14× | 6× | Speed win | 1 |
+| [pirate](pirate-benchmark.md) | 0.02 s | 1 | 20× | 6× | Speed win | 1 |
 | [roadblock](roadblock-benchmark.md) | 0.05 s | 1 | 7× | 6× | Speed win | 1 |
 | [satisfaction](satisfaction-benchmark.md) | 0.05 s | 1 | 5.2× | 6× | Below target | 1 |
 | [shadowline](shadowline-benchmark.md) | 0.05 s | 1 | 10.8× | 3× | Speed win | 1 |
