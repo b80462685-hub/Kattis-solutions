@@ -50,6 +50,7 @@ The original target was 3×; submissions from the later 6× policy are marked in
 | [nearinglondon](nearinglondon-benchmark.md) | 0.05 s | 1 | 10.6× | 6× | Speed win | 1 |
 | [numbermagic](numbermagic-benchmark.md) | 0.02 s | 1 | 14× | 6× | Speed win | 1 |
 | [pirate](pirate-benchmark.md) | 0.02 s | 1 | 20× | 6× | Speed win | 1 |
+| [puzzle2](puzzle2-benchmark.md) | 0.01 s | 1 | 40× | 6× | Speed win | 1 |
 | [roadblock](roadblock-benchmark.md) | 0.05 s | 1 | 7× | 6× | Speed win | 1 |
 | [satisfaction](satisfaction-benchmark.md) | 0.05 s | 1 | 5.2× | 6× | Below target | 1 |
 | [shadowline](shadowline-benchmark.md) | 0.05 s | 1 | 10.8× | 3× | Speed win | 1 |
