@@ -51,6 +51,7 @@ The original target was 3×; submissions from the later 6× policy are marked in
 | [hextechordnance](hextechordnance-benchmark.md) | 0.03 s | 1 | 8× | 6× | Speed win | 1 |
 | [incaseofinvasion](incaseofinvasion-benchmark.md) | 0.04 s | 1 | 11.2× | 6× | Speed win | 1 |
 | [independentinversions](independentinversions-benchmark.md) | 0.02 s | 1 | 16.5× | 6× | Speed win | 1 |
+| [indoorienteering](indoorienteering-benchmark.md) | 0.03 s | 1 | 14× | 6× | Speed win | 1 |
 | [islands2](islands2-benchmark.md) | 0.07 s | 1 | 3.71× | 6× | Below target | 1 |
 | [islandurbanism](islandurbanism-benchmark.md) | 0.06 s | 1 | 14.2× | 6× | Speed win | 1 |
 | [jabbernetwork](jabbernetwork-benchmark.md) | 0.02 s | 1 | 14× | 6× | Speed win | 1 |
