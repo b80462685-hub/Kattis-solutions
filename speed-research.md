@@ -47,6 +47,7 @@ The original target was 3×; submissions from the later 6× policy are marked in
 | [fogcatchers](solutions/batch-06/fogcatchers-benchmark.md) | 0.02 s | 1 | 7× | 6× | Speed win | 1 |
 | [freebiesdistribution](solutions/batch-01/freebiesdistribution-benchmark.md) | 0.05 s | 1 | 9.4× | 3× | Speed win | 1 |
 | [friendships](solutions/batch-05/friendships-benchmark.md) | 0.03 s | 1 | 8× | 6× | Speed win | 1 |
+| [galaxygovernance](solutions/batch-06/galaxygovernance-benchmark.md) | 0.03 s | 1 | 6× | 6× | Speed win | 1 |
 | [garbagetracking](solutions/batch-03/garbagetracking-benchmark.md) | 0.04 s | 1 | 8.5× | 6× | Speed win | 1 |
 | [geometryisfun](solutions/batch-03/geometryisfun-benchmark.md) | 0.04 s | 1 | 10× | 6× | Speed win | 1 |
 | [getjinxed](solutions/batch-02/getjinxed-benchmark.md) | 0.16 s | 1 | 1.75× | 6× | Below target | 1 |
