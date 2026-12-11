@@ -30,6 +30,7 @@ The original target was 3×; submissions from the later 6× policy are marked in
 | [farthestcity](farthestcity-benchmark.md) | 0.08 s | 1 | 5.75× | 6× | Below target | 1 |
 | [fastforward](fastforward-benchmark.md) | 0.05 s | 1 | 7.4× | 6× | Speed win | 1 |
 | [fence](fence-benchmark.md) | 0.01 s | 1 | 27× | 6× | Speed win | 1 |
+| [fickettconjecturepolyomino](fickettconjecturepolyomino-benchmark.md) | 0.01 s | 1 | 25× | 6× | Speed win | 1 |
 | [findingpolly](findingpolly-benchmark.md) | — | — | — | 6× | Compile Error | 1 |
 | [freebiesdistribution](freebiesdistribution-benchmark.md) | 0.05 s | 1 | 9.4× | 3× | Speed win | 1 |
 | [garbagetracking](garbagetracking-benchmark.md) | 0.04 s | 1 | 8.5× | 6× | Speed win | 1 |
