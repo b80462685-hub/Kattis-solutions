@@ -52,6 +52,7 @@ The original target was 3×; submissions from the later 6× policy are marked in
 | [greece](greece-benchmark.md) | 0.01 s | 1 | 18× | 6× | Speed win | 1 |
 | [gridsearch](gridsearch-benchmark.md) | 0.01 s | 1 | 21× | 6× | Speed win | 1 |
 | [hackenbushredblue](hackenbushredblue-benchmark.md) | — | — | — | 6× | Run Time Error | 1 |
+| [hattershatshop](hattershatshop-benchmark.md) | 0.02 s | 1 | 7.5× | 6× | Speed win | 1 |
 | [hextechordnance](hextechordnance-benchmark.md) | 0.03 s | 1 | 8× | 6× | Speed win | 1 |
 | [hotpotatohard](hotpotatohard-benchmark.md) | 0.01 s | 1 | 19× | 6× | Speed win | 1 |
 | [incaseofinvasion](incaseofinvasion-benchmark.md) | 0.04 s | 1 | 11.2× | 6× | Speed win | 1 |
