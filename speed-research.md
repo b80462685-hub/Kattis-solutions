@@ -11,6 +11,7 @@ The original target was 3×; submissions from the later 6× policy are marked in
 | [assemblyline](assemblyline-benchmark.md) | 0.13 s | 1 | 4.92× | 3× | Speed win | 1 |
 | [birdsandbread](birdsandbread-benchmark.md) | 0.05 s | 1 | 5.2× | 3× | Speed win | 1 |
 | [blockregionloading](blockregionloading-benchmark.md) | 0.25 s | 1 | 3.12× | 3× | Speed win | 1 |
+| [bustlingbusride](bustlingbusride-benchmark.md) | 0.01 s | 1 | 43× | 6× | Speed win | 1 |
 | [cameramakers](cameramakers-benchmark.md) | 0.07 s | 1 | 6.43× | 6× | Speed win | 1 |
 | [changeofscenery](changeofscenery-benchmark.md) | 0.05 s | 1 | 7× | 6× | Speed win | 1 |
 | [cleaningrobot](cleaningrobot-benchmark.md) | 0.10 s | 1 | 5.3× | 6× | Below target | 1 |
