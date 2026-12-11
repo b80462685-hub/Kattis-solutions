@@ -22,6 +22,7 @@ The original target was 3×; submissions from the later 6× policy are marked in
 | [deliverydelays](deliverydelays-benchmark.md) | 0.00 s | 1 | — | 6× | Accepted; no verified win | 1 |
 | [dividingkingdom](dividingkingdom-benchmark.md) | 0.04 s | 1 | 8.5× | 6× | Speed win | 1 |
 | [drillsergeant](drillsergeant-benchmark.md) | 0.04 s | 1 | 7× | 6× | Speed win | 1 |
+| [economicinequality](economicinequality-benchmark.md) | 0.02 s | 1 | 16× | 6× | Speed win | 1 |
 | [eightgon](eightgon-benchmark.md) | 0.05 s | 1 | 11× | 3× | Speed win | 1 |
 | [farthestcity](farthestcity-benchmark.md) | 0.08 s | 1 | 5.75× | 6× | Below target | 1 |
 | [fastforward](fastforward-benchmark.md) | 0.05 s | 1 | 7.4× | 6× | Speed win | 1 |
