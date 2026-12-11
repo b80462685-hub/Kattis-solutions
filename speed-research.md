@@ -17,6 +17,7 @@ The original target was 3×; submissions from the later 6× policy are marked in
 | [cameramakers](cameramakers-benchmark.md) | 0.07 s | 1 | 6.43× | 6× | Speed win | 1 |
 | [changeofscenery](changeofscenery-benchmark.md) | 0.05 s | 1 | 7× | 6× | Speed win | 1 |
 | [cleaningrobot](cleaningrobot-benchmark.md) | 0.10 s | 1 | 5.3× | 6× | Below target | 1 |
+| [cliques](cliques-benchmark.md) | 0.01 s | 1 | 20× | 6× | Speed win | 1 |
 | [collection](collection-benchmark.md) | 0.18 s | 1 | 4.11× | 3× | Speed win | 1 |
 | [cookiecutter2](cookiecutter2-benchmark.md) | 0.35 s | 1 | 3× | 6× | Below target | 1 |
 | [correctingcheeseburgers](correctingcheeseburgers-benchmark.md) | 0.02 s | 1 | 19× | 6× | Speed win | 1 |
