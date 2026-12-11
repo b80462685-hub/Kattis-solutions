@@ -28,6 +28,7 @@ The original target was 3×; submissions from the later 6× policy are marked in
 | [economicinequality](economicinequality-benchmark.md) | 0.02 s | 1 | 16× | 6× | Speed win | 1 |
 | [eightgon](eightgon-benchmark.md) | 0.05 s | 1 | 11× | 3× | Speed win | 1 |
 | [engaging](engaging-benchmark.md) | 0.12 s | 1 | 2.33× | 6× | Below target | 1 |
+| [fairandsquare](fairandsquare-benchmark.md) | 0.01 s | 1 | 22× | 6× | Speed win | 1 |
 | [farthestcity](farthestcity-benchmark.md) | 0.08 s | 1 | 5.75× | 6× | Below target | 1 |
 | [fastforward](fastforward-benchmark.md) | 0.05 s | 1 | 7.4× | 6× | Speed win | 1 |
 | [fence](fence-benchmark.md) | 0.01 s | 1 | 27× | 6× | Speed win | 1 |
