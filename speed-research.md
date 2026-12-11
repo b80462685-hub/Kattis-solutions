@@ -38,6 +38,7 @@ The original target was 3×; submissions from the later 6× policy are marked in
 | [findingpolly](findingpolly-benchmark.md) | — | — | — | 6× | Compile Error | 1 |
 | [fishingcontest](fishingcontest-benchmark.md) | 0.02 s | 1 | 14.5× | 6× | Speed win | 1 |
 | [freebiesdistribution](freebiesdistribution-benchmark.md) | 0.05 s | 1 | 9.4× | 3× | Speed win | 1 |
+| [friendships](friendships-benchmark.md) | 0.03 s | 1 | 8× | 6× | Speed win | 1 |
 | [garbagetracking](garbagetracking-benchmark.md) | 0.04 s | 1 | 8.5× | 6× | Speed win | 1 |
 | [geometryisfun](geometryisfun-benchmark.md) | 0.04 s | 1 | 10× | 6× | Speed win | 1 |
 | [getjinxed](getjinxed-benchmark.md) | 0.16 s | 1 | 1.75× | 6× | Below target | 1 |
