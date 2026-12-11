@@ -23,6 +23,7 @@ The original target was 3×; submissions from the later 6× policy are marked in
 | [fence](fence-benchmark.md) | 0.01 s | 1 | 27× | 6× | Speed win | 1 |
 | [findingpolly](findingpolly-benchmark.md) | — | — | — | 6× | Compile Error | 1 |
 | [freebiesdistribution](freebiesdistribution-benchmark.md) | 0.05 s | 1 | 9.4× | 3× | Speed win | 1 |
+| [getjinxed](getjinxed-benchmark.md) | 0.16 s | 1 | 1.75× | 6× | Below target | 1 |
 | [hackenbushredblue](hackenbushredblue-benchmark.md) | — | — | — | 6× | Run Time Error | 1 |
 | [islands2](islands2-benchmark.md) | 0.07 s | 1 | 3.71× | 6× | Below target | 1 |
 | [islandurbanism](islandurbanism-benchmark.md) | 0.06 s | 1 | 14.2× | 6× | Speed win | 1 |
