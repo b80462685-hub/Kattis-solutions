@@ -27,6 +27,7 @@ The original target was 3×; submissions from the later 6× policy are marked in
 | [hackenbushredblue](hackenbushredblue-benchmark.md) | — | — | — | 6× | Run Time Error | 1 |
 | [islands2](islands2-benchmark.md) | 0.07 s | 1 | 3.71× | 6× | Below target | 1 |
 | [islandurbanism](islandurbanism-benchmark.md) | 0.06 s | 1 | 14.2× | 6× | Speed win | 1 |
+| [jabbernetwork](jabbernetwork-benchmark.md) | 0.02 s | 1 | 14× | 6× | Speed win | 1 |
 | [jeopardisedjourney](jeopardisedjourney-benchmark.md) | 0.06 s | 1 | 18× | 3× | Speed win | 1 |
 | [jewelheist](jewelheist-benchmark.md) | 0.15 s | 1 | 4.8× | 3× | Speed win | 1 |
 | [kingdomofhamsters](kingdomofhamsters-benchmark.md) | 0.03 s | 1 | 15.7× | 3× | Speed win | 1 |
