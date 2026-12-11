@@ -8,6 +8,7 @@
 - [`fencesmakegoodneighbors`](fencesmakegoodneighbors-benchmark.md) · [Source](fencesmakegoodneighbors.cpp)
 - [`fogcatchers`](fogcatchers-benchmark.md) · [Source](fogcatchers.cpp)
 - [`galaxygovernance`](galaxygovernance-benchmark.md) · [Source](galaxygovernance.cpp)
+- [`geneticfraud`](geneticfraud-benchmark.md) · [Source](geneticfraud.cpp)
 - [`greece`](greece-benchmark.md) · [Source](greece.cpp)
 - [`hattershatshop`](hattershatshop-benchmark.md) · [Source](hattershatshop.cpp)
 - [`heapstrees`](heapstrees-benchmark.md) · [Source](heapstrees.cpp)
