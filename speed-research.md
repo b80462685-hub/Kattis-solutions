@@ -51,6 +51,7 @@ The original target was 3×; submissions from the later 6× policy are marked in
 | [jeopardisedjourney](jeopardisedjourney-benchmark.md) | 0.06 s | 1 | 18× | 3× | Speed win | 1 |
 | [jewelheist](jewelheist-benchmark.md) | 0.15 s | 1 | 4.8× | 3× | Speed win | 1 |
 | [jigsawpresent](jigsawpresent-benchmark.md) | 0.11 s | 1 | 2.91× | 6× | Below target | 1 |
+| [keytoknowledge](keytoknowledge-benchmark.md) | 0.00 s | 1 | — | 6× | Accepted; no verified win | 1 |
 | [kingdomofhamsters](kingdomofhamsters-benchmark.md) | 0.03 s | 1 | 15.7× | 3× | Speed win | 1 |
 | [knightofthetarotcards](knightofthetarotcards-benchmark.md) | 0.01 s | 1 | 25× | 6× | Speed win | 1 |
 | [longexposure](longexposure-benchmark.md) | 0.01 s | 1 | 37× | 6× | Speed win | 1 |
