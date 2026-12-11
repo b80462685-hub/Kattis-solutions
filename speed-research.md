@@ -9,6 +9,7 @@ The original target was 3×; submissions from the later 6× policy are marked in
 | --- | ---: | ---: | ---: | ---: | --- | ---: |
 | [alwaysknowwhereyourtowelis](alwaysknowwhereyourtowelis-benchmark.md) | 0.01 s | 1 | 55× | 6× | Speed win | 1 |
 | [assemblyline](assemblyline-benchmark.md) | 0.13 s | 1 | 4.92× | 3× | Speed win | 1 |
+| [beacons](beacons-benchmark.md) | 0.02 s | 1 | 9.5× | 6× | Speed win | 1 |
 | [birdsandbread](birdsandbread-benchmark.md) | 0.05 s | 1 | 5.2× | 3× | Speed win | 1 |
 | [blockregionloading](blockregionloading-benchmark.md) | 0.25 s | 1 | 3.12× | 3× | Speed win | 1 |
 | [bossrush](bossrush-benchmark.md) | 0.01 s | 1 | 21× | 6× | Speed win | 1 |
