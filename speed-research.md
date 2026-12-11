@@ -61,6 +61,7 @@ The original target was 3×; submissions from the later 6× policy are marked in
 | [packingpests](packingpests-benchmark.md) | 0.02 s | 1 | 11.5× | 6× | Speed win | 1 |
 | [pirate](pirate-benchmark.md) | 0.02 s | 1 | 20× | 6× | Speed win | 1 |
 | [puzzle2](puzzle2-benchmark.md) | 0.01 s | 1 | 40× | 6× | Speed win | 1 |
+| [replicatorremix](replicatorremix-benchmark.md) | 0.02 s | 1 | 13× | 6× | Speed win | 1 |
 | [roadblock](roadblock-benchmark.md) | 0.05 s | 1 | 7× | 6× | Speed win | 1 |
 | [san](san-benchmark.md) | 0.05 s | 1 | 10.8× | 6× | Speed win | 1 |
 | [satisfaction](satisfaction-benchmark.md) | 0.05 s | 1 | 5.2× | 6× | Below target | 1 |
