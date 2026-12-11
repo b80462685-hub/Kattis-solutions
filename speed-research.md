@@ -56,5 +56,6 @@ The original target was 3×; submissions from the later 6× policy are marked in
 | [thepointofnoreturn](thepointofnoreturn-benchmark.md) | 0.09 s | 1 | 4× | 6× | Below target | 1 |
 | [thief](thief-benchmark.md) | 0.05 s | 1 | 10.8× | 6× | Speed win | 1 |
 | [toursdesalesforce](toursdesalesforce-benchmark.md) | 0.01 s | 1 | 36× | 6× | Speed win | 1 |
+| [trainline](trainline-benchmark.md) | 0.04 s | 1 | 8.25× | 6× | Speed win | 1 |
 | [treevalidator](treevalidator-benchmark.md) | 0.08 s | 1 | 5.87× | 6× | Below target | 1 |
 | [whiteboard](whiteboard-benchmark.md) | 0.03 s | 1 | 11.3× | 6× | Speed win | 1 |
