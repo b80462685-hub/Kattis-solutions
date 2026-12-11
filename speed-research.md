@@ -64,6 +64,7 @@ The original target was 3×; submissions from the later 6× policy are marked in
 | [shadowline](shadowline-benchmark.md) | 0.05 s | 1 | 10.8× | 3× | Speed win | 1 |
 | [shakespearewho](shakespearewho-benchmark.md) | 0.02 s | 1 | 15× | 6× | Speed win | 1 |
 | [stickpurchase](stickpurchase-benchmark.md) | 0.04 s | 1 | 9.25× | 6× | Speed win | 1 |
+| [sweepstakes](sweepstakes-benchmark.md) | 0.02 s | 1 | 14× | 6× | Speed win | 1 |
 | [template](template-benchmark.md) | 0.24 s | 1 | 1.42× | 6× | Below target | 1 |
 | [templemaze](templemaze-benchmark.md) | 0.03 s | 1 | 19.3× | 3× | Speed win | 1 |
 | [theline](theline-benchmark.md) | 0.26 s | 1 | 4.19× | 3× | Speed win | 1 |
