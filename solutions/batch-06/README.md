@@ -13,6 +13,7 @@
 - [`hattershatshop`](hattershatshop-benchmark.md) · [Source](hattershatshop.cpp)
 - [`heapstrees`](heapstrees-benchmark.md) · [Source](heapstrees.cpp)
 - [`hotpotatohard`](hotpotatohard-benchmark.md) · [Source](hotpotatohard.cpp)
+- [`indianajones`](indianajones-benchmark.md) · [Source](indianajones.cpp)
 - [`kralj`](kralj-benchmark.md) · [Source](kralj.cpp)
 - [`leakycauldron`](leakycauldron-benchmark.md) · [Source](leakycauldron.cpp)
 - [`mappingtheundercity`](mappingtheundercity-benchmark.md) · [Source](mappingtheundercity.cpp)

@@ -10,4 +10,4 @@ New problems are appended in judging order, so existing links stay stable.
 - [batch-03](batch-03/README.md) (20 entries)
 - [batch-04](batch-04/README.md) (20 entries)
 - [batch-05](batch-05/README.md) (20 entries)
-- [batch-06](batch-06/README.md) (17 entries)
+- [batch-06](batch-06/README.md) (18 entries)

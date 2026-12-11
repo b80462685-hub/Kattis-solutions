@@ -63,6 +63,7 @@ The original target was 3×; submissions from the later 6× policy are marked in
 | [hotpotatohard](solutions/batch-06/hotpotatohard-benchmark.md) | 0.01 s | 1 | 19× | 6× | Speed win | 1 |
 | [incaseofinvasion](solutions/batch-04/incaseofinvasion-benchmark.md) | 0.04 s | 1 | 11.2× | 6× | Speed win | 1 |
 | [independentinversions](solutions/batch-03/independentinversions-benchmark.md) | 0.02 s | 1 | 16.5× | 6× | Speed win | 1 |
+| [indianajones](solutions/batch-06/indianajones-benchmark.md) | 0.02 s | 1 | 12.5× | 6× | Speed win | 1 |
 | [indoorienteering](solutions/batch-05/indoorienteering-benchmark.md) | 0.03 s | 1 | 14× | 6× | Speed win | 1 |
 | [islands2](solutions/batch-02/islands2-benchmark.md) | 0.07 s | 1 | 3.71× | 6× | Below target | 1 |
 | [islandurbanism](solutions/batch-02/islandurbanism-benchmark.md) | 0.06 s | 1 | 14.2× | 6× | Speed win | 1 |
