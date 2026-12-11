@@ -42,6 +42,7 @@ The original target was 3×; submissions from the later 6× policy are marked in
 | [getjinxed](getjinxed-benchmark.md) | 0.16 s | 1 | 1.75× | 6× | Below target | 1 |
 | [giganotosaurusgame](giganotosaurusgame-benchmark.md) | 0.01 s | 1 | 31× | 6× | Speed win | 1 |
 | [greatestpair](greatestpair-benchmark.md) | 0.05 s | 1 | 6.6× | 6× | Speed win | 1 |
+| [gridsearch](gridsearch-benchmark.md) | 0.01 s | 1 | 21× | 6× | Speed win | 1 |
 | [hackenbushredblue](hackenbushredblue-benchmark.md) | — | — | — | 6× | Run Time Error | 1 |
 | [incaseofinvasion](incaseofinvasion-benchmark.md) | 0.04 s | 1 | 11.2× | 6× | Speed win | 1 |
 | [independentinversions](independentinversions-benchmark.md) | 0.02 s | 1 | 16.5× | 6× | Speed win | 1 |
