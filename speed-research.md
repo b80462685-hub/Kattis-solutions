@@ -62,6 +62,7 @@ The original target was 3×; submissions from the later 6× policy are marked in
 | [keytoknowledge](keytoknowledge-benchmark.md) | 0.00 s | 1 | — | 6× | Accepted; no verified win | 1 |
 | [kingdomofhamsters](kingdomofhamsters-benchmark.md) | 0.03 s | 1 | 15.7× | 3× | Speed win | 1 |
 | [knightofthetarotcards](knightofthetarotcards-benchmark.md) | 0.01 s | 1 | 25× | 6× | Speed win | 1 |
+| [loneknight](loneknight-benchmark.md) | 0.00 s | 1 | — | 6× | Accepted; no verified win | 1 |
 | [longexposure](longexposure-benchmark.md) | 0.01 s | 1 | 37× | 6× | Speed win | 1 |
 | [loopingaround](loopingaround-benchmark.md) | 0.05 s | 1 | 9.4× | 6× | Speed win | 1 |
 | [lostmap2](lostmap2-benchmark.md) | 0.15 s | 1 | 1.67× | 6× | Below target | 1 |
