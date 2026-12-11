@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kattis Speed Lab · Results Dashboard</title>
+<style>
+:root{color-scheme:dark;--bg:#0b1522;--panel:#132237;--line:#30435c;--text:#f2f6ff;--muted:#a9bbd4;--accent:#74e4c4;--blue:#8ebaff;--amber:#fbd88c}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 75% 0,#1b3451 0,transparent 54%),var(--bg);color:var(--text);font:16px/1.5 system-ui,sans-serif}
+main{width:min(1160px,100% - 32px);margin:38px auto 55px}header,.toolbar,.foot{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+h1{font-size:clamp(2rem,6vw,4rem);line-height:1.04;margin:.25rem 0 .45rem;letter-spacing:-.05em}h2{font-size:1.15rem;margin:0 0 .65rem}
+small,.muted,label,caption{color:var(--muted)}.eyebrow{color:var(--accent);font-weight:750;letter-spacing:.15em;font-size:.8rem;text-transform:uppercase}p{margin:.4rem 0}
+a{color:var(--blue)}button,input,select{font:inherit;background:#0d1a2a;border:1px solid var(--line);border-radius:8px;color:var(--text);padding:.55rem .72rem}button{cursor:pointer}button:hover{border-color:var(--accent)}button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.primary{color:#05281d;background:var(--accent);font-weight:750;border-color:transparent}.cards,.charts{display:grid;gap:12px;margin:18px 0}.cards{grid-template-columns:repeat(4,1fr)}.charts{grid-template-columns:1fr 1fr}.card,.panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 18px}.metric{font-size:2rem;font-weight:780;line-height:1.2;font-variant-numeric:tabular-nums}.progress{height:6px;border-radius:4px;background:var(--line);margin-top:8px;overflow:hidden}.progress span,.track span{display:block;height:100%;background:var(--accent);border-radius:4px}
+.bar{display:grid;grid-template-columns:minmax(5rem,10rem) 1fr 3.2rem;align-items:center;gap:9px;margin:.45rem 0;font-size:.85rem}.bar.direct{grid-template-columns:minmax(7rem,12rem) 1fr 3.2rem}.bar .name{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.track{height:8px;border-radius:4px;background:var(--line);overflow:hidden}.track span{background:var(--blue)}.bands .track span{background:var(--accent)}.bar strong{text-align:right;font-variant-numeric:tabular-nums}
+.controls{display:flex;gap:10px;align-items:end;flex-wrap:wrap}.controls label{display:grid;gap:3px;font-size:.86rem}.controls input{max-width:100%}.tablebox{overflow:auto;margin-top:12px}table{width:100%;border-collapse:collapse;min-width:650px;font-variant-numeric:tabular-nums}caption{text-align:left;padding:.4rem 0}th,td{text-align:left;border-bottom:1px solid var(--line);padding:.5rem .48rem;white-space:nowrap}th button{border:0;background:transparent;padding:.23rem .15rem;font-size:.86rem}th[aria-sort]:not([aria-sort=none]) button{color:var(--accent)}tr:hover td{background:#1b2f48}.status{border-radius:20px;padding:3px 8px;font-size:.82rem;background:#283a51}.win{color:var(--accent);background:#173c3d}.miss{color:var(--amber);background:#3f352b}.foot{margin-top:14px;font-size:.86rem}.section-note{font-size:.87rem}
+@media(max-width:780px){main{margin-top:22px}.cards{grid-template-columns:1fr 1fr}.charts{grid-template-columns:1fr}.card,.panel{padding:12px}.controls label:first-child{width:100%}.controls input{width:100%}}
+</style></head>
+<body><main>
+<header><div><div class="eyebrow">Programming performance / experiment tracker</div><h1>Kattis Speed Lab</h1><p class="muted">Judge results against the displayed runtime runner-up.</p></div><div><button id="refresh" class="primary" type="button">Refresh from GitHub</button></div></header>
+<p id="source" class="section-note muted" role="status">Loading embedded results…</p>
+<section class="cards" id="cards" aria-label="Campaign totals"></section>
+<section class="charts" aria-label="Charts for the filtered results">
+<div class="panel"><h2>Fastest verified results</h2><p class="muted section-note">Top 8 runtime #1 entries in this view with a reported ratio.</p><div id="top"></div></div>
+<div class="panel"><h2>Speedup distribution</h2><p class="muted section-note">Comparable first-place results in this view, bucketed by ratio.</p><div id="bands" class="bands"></div></div>
+</section>
+<section class="panel" aria-labelledby="results"><div class="toolbar"><h2 id="results">Problem results</h2><button id="csv" type="button">Export filtered CSV</button></div>
+<div class="controls">
+<label>Search problems<input id="search" type="search" placeholder="e.g. orchard or boss"></label>
+<label>Outcome<select id="outcome"><option value="">All outcomes</option><option value="strict">Current-rule 6× wins</option><option value="win">Wins under either rule</option><option value="miss">Accepted below target</option><option value="unknown">Accepted, no verified result</option><option value="not">Not accepted</option></select></label>
+<label>Target<select id="target"><option value="">Any target</option><option value="6">6×</option><option value="3">3×</option></select></label>
+<button id="reset" type="button">Reset filters</button>
+</div>
+<div class="tablebox"><table><caption id="count" aria-live="polite"></caption><thead><tr id="headers"></tr></thead><tbody id="rows"></tbody></table></div></section>
+<div class="foot"><span>Runtime snapshots are rounded. A displayed 0.00 s never establishes a numeric ratio. Earlier 3× wins are not counted as current-rule wins.</span><a id="ledger" href="https://github.com/b80462685-hub/Kattis-solutions/blob/main/speed-research.md">Source ledger ↗</a></div>
+<noscript><p>Enable JavaScript to sort and filter, or open the source ledger above.</p></noscript>
+</main><script id="snapshot" type="application/json">{"ledger": "# Kattis speed research: judge results\n\nSingle-attempt validation where possible. Public positions are snapshots;\njudging times are rounded and not controlled reruns on matched hardware.\nA speed win means runtime #1 and the per-attempt target versus the post-submission runner-up.\nThe original target was 3×; submissions from the later 6× policy are marked individually.\n\n| Problem | Best accepted | Runtime rank | Speedup vs runner-up | Target | Outcome | Attempts |\n| --- | ---: | ---: | ---: | ---: | --- | ---: |\n| [alwaysknowwhereyourtowelis](alwaysknowwhereyourtowelis-benchmark.md) | 0.01 s | 1 | 55× | 6× | Speed win | 1 |\n| [assemblyline](assemblyline-benchmark.md) | 0.13 s | 1 | 4.92× | 3× | Speed win | 1 |\n| [birdsandbread](birdsandbread-benchmark.md) | 0.05 s | 1 | 5.2× | 3× | Speed win | 1 |\n| [blockregionloading](blockregionloading-benchmark.md) | 0.25 s | 1 | 3.12× | 3× | Speed win | 1 |\n| [bossrush](bossrush-benchmark.md) | 0.01 s | 1 | 21× | 6× | Speed win | 1 |\n| [bustlingbusride](bustlingbusride-benchmark.md) | 0.01 s | 1 | 43× | 6× | Speed win | 1 |\n| [cameramakers](cameramakers-benchmark.md) | 0.07 s | 1 | 6.43× | 6× | Speed win | 1 |\n| [changeofscenery](changeofscenery-benchmark.md) | 0.05 s | 1 | 7× | 6× | Speed win | 1 |\n| [cleaningrobot](cleaningrobot-benchmark.md) | 0.10 s | 1 | 5.3× | 6× | Below target | 1 |\n| [collection](collection-benchmark.md) | 0.18 s | 1 | 4.11× | 3× | Speed win | 1 |\n| [cookiecutter2](cookiecutter2-benchmark.md) | 0.35 s | 1 | 3× | 6× | Below target | 1 |\n| [correctingcheeseburgers](correctingcheeseburgers-benchmark.md) | 0.02 s | 1 | 19× | 6× | Speed win | 1 |\n| [countingtrees](countingtrees-benchmark.md) | 0.03 s | 1 | 8.67× | 6× | Speed win | 1 |\n| [curupira](curupira-benchmark.md) | 0.02 s | 1 | 13.5× | 6× | Speed win | 1 |\n| [deliverydelays](deliverydelays-benchmark.md) | 0.00 s | 1 | — | 6× | Accepted; no verified win | 1 |\n| [dividingkingdom](dividingkingdom-benchmark.md) | 0.04 s | 1 | 8.5× | 6× | Speed win | 1 |\n| [drillsergeant](drillsergeant-benchmark.md) | 0.04 s | 1 | 7× | 6× | Speed win | 1 |\n| [economicinequality](economicinequality-benchmark.md) | 0.02 s | 1 | 16× | 6× | Speed win | 1 |\n| [eightgon](eightgon-benchmark.md) | 0.05 s | 1 | 11× | 3× | Speed win | 1 |\n| [engaging](engaging-benchmark.md) | 0.12 s | 1 | 2.33× | 6× | Below target | 1 |\n| [farthestcity](farthestcity-benchmark.md) | 0.08 s | 1 | 5.75× | 6× | Below target | 1 |\n| [fastforward](fastforward-benchmark.md) | 0.05 s | 1 | 7.4× | 6× | Speed win | 1 |\n| [fence](fence-benchmark.md) | 0.01 s | 1 | 27× | 6× | Speed win | 1 |\n| [findingpolly](findingpolly-benchmark.md) | — | — | — | 6× | Compile Error | 1 |\n| [freebiesdistribution](freebiesdistribution-benchmark.md) | 0.05 s | 1 | 9.4× | 3× | Speed win | 1 |\n| [garbagetracking](garbagetracking-benchmark.md) | 0.04 s | 1 | 8.5× | 6× | Speed win | 1 |\n| [geometryisfun](geometryisfun-benchmark.md) | 0.04 s | 1 | 10× | 6× | Speed win | 1 |\n| [getjinxed](getjinxed-benchmark.md) | 0.16 s | 1 | 1.75× | 6× | Below target | 1 |\n| [giganotosaurusgame](giganotosaurusgame-benchmark.md) | 0.01 s | 1 | 31× | 6× | Speed win | 1 |\n| [greatestpair](greatestpair-benchmark.md) | 0.05 s | 1 | 6.6× | 6× | Speed win | 1 |\n| [hackenbushredblue](hackenbushredblue-benchmark.md) | — | — | — | 6× | Run Time Error | 1 |\n| [incaseofinvasion](incaseofinvasion-benchmark.md) | 0.04 s | 1 | 11.2× | 6× | Speed win | 1 |\n| [independentinversions](independentinversions-benchmark.md) | 0.02 s | 1 | 16.5× | 6× | Speed win | 1 |\n| [islands2](islands2-benchmark.md) | 0.07 s | 1 | 3.71× | 6× | Below target | 1 |\n| [islandurbanism](islandurbanism-benchmark.md) | 0.06 s | 1 | 14.2× | 6× | Speed win | 1 |\n| [jabbernetwork](jabbernetwork-benchmark.md) | 0.02 s | 1 | 14× | 6× | Speed win | 1 |\n| [jeopardisedjourney](jeopardisedjourney-benchmark.md) | 0.06 s | 1 | 18× | 3× | Speed win | 1 |\n| [jewelheist](jewelheist-benchmark.md) | 0.15 s | 1 | 4.8× | 3× | Speed win | 1 |\n| [jigsawpresent](jigsawpresent-benchmark.md) | 0.11 s | 1 | 2.91× | 6× | Below target | 1 |\n| [kingdomofhamsters](kingdomofhamsters-benchmark.md) | 0.03 s | 1 | 15.7× | 3× | Speed win | 1 |\n| [knightofthetarotcards](knightofthetarotcards-benchmark.md) | 0.01 s | 1 | 25× | 6× | Speed win | 1 |\n| [longexposure](longexposure-benchmark.md) | 0.01 s | 1 | 37× | 6× | Speed win | 1 |\n| [loopingaround](loopingaround-benchmark.md) | 0.05 s | 1 | 9.4× | 6× | Speed win | 1 |\n| [lostmap2](lostmap2-benchmark.md) | 0.15 s | 1 | 1.67× | 6× | Below target | 1 |\n| [lunchtimenamerecall](lunchtimenamerecall-benchmark.md) | 0.05 s | 1 | 5.4× | 6× | Below target | 1 |\n| [magicalgcd](magicalgcd-benchmark.md) | 0.04 s | 1 | 6.5× | 6× | Speed win | 1 |\n| [mallescape](mallescape-benchmark.md) | 0.07 s | 1 | 3.71× | 3× | Speed win | 1 |\n| [mappingthegreatsea](mappingthegreatsea-benchmark.md) | 0.02 s | 1 | 12.5× | 6× | Speed win | 1 |\n| [mirrormadness](mirrormadness-benchmark.md) | 0.03 s | 1 | 9× | 6× | Speed win | 1 |\n| [myrtunnlarna](myrtunnlarna-benchmark.md) | 0.07 s | 1 | 3.43× | 3× | Speed win | 1 |\n| [navigation](navigation-benchmark.md) | 0.19 s | 1 | 3.47× | 3× | Speed win | 1 |\n| [nearinglondon](nearinglondon-benchmark.md) | 0.05 s | 1 | 10.6× | 6× | Speed win | 1 |\n| [numbermagic](numbermagic-benchmark.md) | 0.02 s | 1 | 14× | 6× | Speed win | 1 |\n| [orchardfence](orchardfence-benchmark.md) | 0.02 s | 1 | 22× | 6× | Speed win | 1 |\n| [packingpests](packingpests-benchmark.md) | 0.02 s | 1 | 11.5× | 6× | Speed win | 1 |\n| [pirate](pirate-benchmark.md) | 0.02 s | 1 | 20× | 6× | Speed win | 1 |\n| [puzzle2](puzzle2-benchmark.md) | 0.01 s | 1 | 40× | 6× | Speed win | 1 |\n| [replicatorremix](replicatorremix-benchmark.md) | 0.02 s | 1 | 13× | 6× | Speed win | 1 |\n| [roadblock](roadblock-benchmark.md) | 0.05 s | 1 | 7× | 6× | Speed win | 1 |\n| [san](san-benchmark.md) | 0.05 s | 1 | 10.8× | 6× | Speed win | 1 |\n| [satisfaction](satisfaction-benchmark.md) | 0.05 s | 1 | 5.2× | 6× | Below target | 1 |\n| [shadowline](shadowline-benchmark.md) | 0.05 s | 1 | 10.8× | 3× | Speed win | 1 |\n| [shakespearewho](shakespearewho-benchmark.md) | 0.02 s | 1 | 15× | 6× | Speed win | 1 |\n| [stickpurchase](stickpurchase-benchmark.md) | 0.04 s | 1 | 9.25× | 6× | Speed win | 1 |\n| [substringswitcheroo](substringswitcheroo-benchmark.md) | 0.02 s | 1 | 11.5× | 6× | Speed win | 1 |\n| [sweepstakes](sweepstakes-benchmark.md) | 0.02 s | 1 | 14× | 6× | Speed win | 1 |\n| [template](template-benchmark.md) | 0.24 s | 1 | 1.42× | 6× | Below target | 1 |\n| [templemaze](templemaze-benchmark.md) | 0.03 s | 1 | 19.3× | 3× | Speed win | 1 |\n| [theline](theline-benchmark.md) | 0.26 s | 1 | 4.19× | 3× | Speed win | 1 |\n| [thepointofnoreturn](thepointofnoreturn-benchmark.md) | 0.09 s | 1 | 4× | 6× | Below target | 1 |\n| [thief](thief-benchmark.md) | 0.05 s | 1 | 10.8× | 6× | Speed win | 1 |\n| [toursdesalesforce](toursdesalesforce-benchmark.md) | 0.01 s | 1 | 36× | 6× | Speed win | 1 |\n| [trainline](trainline-benchmark.md) | 0.04 s | 1 | 8.25× | 6× | Speed win | 1 |\n| [treevalidator](treevalidator-benchmark.md) | 0.08 s | 1 | 5.87× | 6× | Below target | 1 |\n| [triwizard](triwizard-benchmark.md) | 0.01 s | 1 | 38× | 6× | Speed win | 1 |\n| [uniformsubtrees](uniformsubtrees-benchmark.md) | 0.01 s | 1 | 23× | 6× | Speed win | 1 |\n| [whiteboard](whiteboard-benchmark.md) | 0.03 s | 1 | 11.3× | 6× | Speed win | 1 |\n", "commit": "c87152e", "count": 77}</script>
+<script>
+'use strict';
+const REPO='https://github.com/b80462685-hub/Kattis-solutions/blob/main/';
+const RAW='https://raw.githubusercontent.com/b80462685-hub/Kattis-solutions/refs/heads/main/speed-research.md';
+const $=id=>document.getElementById(id);
+const snapshot=JSON.parse($('snapshot').textContent);
+const columns=[['id','Problem'],['time','Judge time'],['rank','Runtime rank'],['ratio','Speedup'],['target','Target'],['outcome','Outcome'],['tries','Attempts']];
+const state={rows:parse(snapshot.ledger),sort:'ratio',ascending:false};
+function parse(md){
+  const n=s=>/^-?\d+(?:\.\d+)?(?:×| s)?$/.test(s)?Number.parseFloat(s):null;
+  const rows=[];
+  for(const line of md.split(/\r?\n/)){
+    if(!line.startsWith('| ['))continue;
+    const c=line.split('|').slice(1,-1).map(s=>s.trim());
+    const m=/^\[([a-z0-9]+)\]\(\1-benchmark\.md\)$/.exec(c[0]);
+    if(!m||c.length!==7)continue;
+    rows.push({id:m[1],time:n(c[1]),rank:n(c[2]),ratio:n(c[3]),target:n(c[4]),outcome:c[5],tries:n(c[6])});
+  }
+  if(!rows.length||new Set(rows.map(r=>r.id)).size!==rows.length)throw Error('Missing or duplicated result rows');
+  return rows;
+}
+const isWin=r=>r.outcome==='Speed win';
+const isStrict=r=>r.target===6&&isWin(r)&&r.rank===1&&r.ratio>=6;
+const accepted=r=>r.time!==null||isWin(r)||/^(Accepted|Below target)/i.test(r.outcome);
+function matches(r,q,filter,target){
+  if(q&&!r.id.includes(q)&&!r.outcome.toLowerCase().includes(q))return false;
+  if(target&&r.target!==Number(target))return false;
+  return !filter||({strict:isStrict(r),win:isWin(r),miss:r.outcome==='Below target',unknown:accepted(r)&&!isWin(r)&&r.outcome!=='Below target',not:!accepted(r)})[filter];
+}
+function compare(a,b){
+  const x=a[state.sort],y=b[state.sort];
+  if(x===null||y===null){if(x===y)return a.id.localeCompare(b.id);return x===null?1:-1}
+  const d=typeof x==='number'?x-y:x.localeCompare(y);
+  return (state.ascending?d:-d)||a.id.localeCompare(b.id);
+}
+function display(key,v){
+  if(v===null)return '—';
+  if(key==='time')return v.toFixed(2)+' s';
+  if(key==='ratio'||key==='target')return v+'×';
+  return String(v);
+}
+function make(tag,value='',cls=''){
+  const el=document.createElement(tag);el.textContent=String(value);if(cls)el.className=cls;return el;
+}
+function replace(id,...els){$(id).replaceChildren(...els)}
+function metric(value,label,detail,progress){
+  const d=make('div','','card');d.append(make('div',value,'metric'),make('div',label),make('small',detail));
+  if(progress!==undefined){const p=make('div','','progress'),s=make('span');s.style.width=Math.max(0,Math.min(100,progress))+'%';p.append(s);d.append(p)}
+  return d;
+}
+function totals(){
+  const data=state.rows,rank1=data.filter(r=>r.rank===1).length, acc=data.filter(accepted).length, wins=data.filter(isStrict).length, strictRuns=data.filter(r=>r.target===6).length;
+  replace('cards',metric(data.length+' / 300','Problems judged','Distinct problems',100*data.length/300),
+    metric(acc,'Accepted',Math.round(100*acc/data.length)+'% of judged'),
+    metric(wins,'Verified ≥6× wins',wins+' of '+strictRuns+' under the 6× rule'),
+    metric(rank1,'Runtime #1','Includes ratios below the target'));
+}
+function makeBar(label,value,max,pretty,direct){
+  const b=make('div','',direct?'bar direct':'bar'),name=make('span',label,'name'),track=make('span','','track'),fill=make('span');
+  name.title=label;fill.style.width=(max?100*value/max:0)+'%';track.append(fill);b.append(name,track,make('strong',pretty));return b;
+}
+function charts(rows){
+  const comparable=rows.filter(r=>r.rank===1&&r.ratio!==null&&r.ratio>0);
+  const top=comparable.slice().sort((a,b)=>b.ratio-a.ratio||a.id.localeCompare(b.id)).slice(0,8);
+  replace('top',...(top.length?top.map(r=>makeBar(r.id,r.ratio,top[0].ratio,r.ratio+'×',true)):[make('p','No comparable first-place results.','muted')]));
+  const bins=[['Under 3×',0,3],['3–<6×',3,6],['6–<10×',6,10],['10–<20×',10,20],['20–<40×',20,40],['40× and up',40,Infinity]];
+  const counts=bins.map(([,lo,hi])=>comparable.filter(r=>r.ratio>=lo&&r.ratio<hi).length);
+  replace('bands',...bins.map(([label],i)=>makeBar(label,counts[i],Math.max(...counts),counts[i],false)));
+}
+function selected(){
+  return state.rows.filter(r=>matches(r,$('search').value.toLowerCase().trim(),$('outcome').value,$('target').value)).sort(compare);
+}
+function render(){
+  const rows=selected();
+  replace('headers',...columns.map(([key,label])=>{
+    const th=make('th'),button=make('button',label+(state.sort===key?(state.ascending?' ↑':' ↓'):''));th.scope='col';
+    th.setAttribute('aria-sort',state.sort===key?(state.ascending?'ascending':'descending'):'none');
+    button.type='button';button.addEventListener('click',()=>{state.ascending=state.sort===key?!state.ascending:!['ratio','tries'].includes(key);state.sort=key;render();$('headers').children[columns.findIndex(c=>c[0]===key)].firstElementChild.focus()});
+    th.append(button);return th;
+  }));
+  $('count').textContent=rows.length+' of '+state.rows.length+' problems';
+  replace('rows',...rows.map(r=>{
+    const tr=make('tr');
+    for(const [key] of columns){
+      const td=make('td');
+      if(key==='id'){const a=make('a',r.id);a.href=REPO+r.id+'-benchmark.md';td.append(a)}
+      else if(key==='outcome'){td.append(make('span',r.outcome,'status'+(isWin(r)?' win':r.outcome==='Below target'?' miss':'')))}
+      else td.textContent=display(key,r[key]);
+      tr.append(td);
+    }
+    return tr;
+  }));
+  if(!rows.length){const tr=make('tr'),td=make('td','No matching results.');td.colSpan=columns.length;tr.append(td);$('rows').append(tr)}
+  charts(rows);
+}
+async function refresh(){
+  $('refresh').disabled=true;$('source').textContent='Checking public GitHub ledger…';
+  try{
+    const response=await fetch(RAW,{cache:'no-store',signal:AbortSignal.timeout(12000)});
+    if(!response.ok)throw Error('Ledger HTTP '+response.status);
+    const fresh=parse(await response.text());
+    if(fresh.length<snapshot.count)throw Error('Refusing to replace snapshot with fewer rows');
+    state.rows=fresh;totals();render();
+    $('source').textContent='Refreshed from GitHub · '+new Date().toISOString().replace('T',' ').slice(0,16)+' UTC';
+  }catch(err){
+    $('source').textContent='GitHub refresh unavailable. Keeping the last loaded data ('+state.rows.length+' problems).';
+  }finally{$('refresh').disabled=false}
+}
+function csv(rows){
+  const quote=v=>'"'+String(v??'').replaceAll('"','""')+'"';
+  const keys=['id','time','rank','ratio','target','outcome','tries'];
+  return ['problem,judge_time_s,runtime_rank,speedup,target,outcome,attempts',...rows.map(r=>keys.map(k=>quote(r[k])).join(','))].join('\r\n')+'\r\n';
+}
+$('refresh').addEventListener('click',refresh);
+$('search').addEventListener('input',render);
+for(const id of ['outcome','target'])$(id).addEventListener('change',render);
+$('reset').addEventListener('click',()=>{for(const id of ['search','outcome','target'])$(id).value='';state.sort='ratio';state.ascending=false;render();$('search').focus()});
+$('csv').addEventListener('click',()=>{const a=make('a');a.href=URL.createObjectURL(new Blob([csv(selected())],{type:'text/csv;charset=utf-8'}));a.download='kattis-results.csv';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),1000)});
+$('source').textContent='Embedded GitHub snapshot · '+snapshot.count+' problems · commit '+snapshot.commit;
+totals();render();
+</script></body></html>
