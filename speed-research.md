@@ -42,6 +42,7 @@ The original target was 3×; submissions from the later 6× policy are marked in
 | [fickettconjecturepolyomino](fickettconjecturepolyomino-benchmark.md) | 0.01 s | 1 | 25× | 6× | Speed win | 1 |
 | [findingpolly](findingpolly-benchmark.md) | — | — | — | 6× | Compile Error | 1 |
 | [fishingcontest](fishingcontest-benchmark.md) | 0.02 s | 1 | 14.5× | 6× | Speed win | 1 |
+| [fogcatchers](fogcatchers-benchmark.md) | 0.02 s | 1 | 7× | 6× | Speed win | 1 |
 | [freebiesdistribution](freebiesdistribution-benchmark.md) | 0.05 s | 1 | 9.4× | 3× | Speed win | 1 |
 | [friendships](friendships-benchmark.md) | 0.03 s | 1 | 8× | 6× | Speed win | 1 |
 | [garbagetracking](garbagetracking-benchmark.md) | 0.04 s | 1 | 8.5× | 6× | Speed win | 1 |
