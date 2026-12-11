@@ -28,6 +28,7 @@ The original target was 3×; submissions from the later 6× policy are marked in
 | [garbagetracking](garbagetracking-benchmark.md) | 0.04 s | 1 | 8.5× | 6× | Speed win | 1 |
 | [geometryisfun](geometryisfun-benchmark.md) | 0.04 s | 1 | 10× | 6× | Speed win | 1 |
 | [getjinxed](getjinxed-benchmark.md) | 0.16 s | 1 | 1.75× | 6× | Below target | 1 |
+| [greatestpair](greatestpair-benchmark.md) | 0.05 s | 1 | 6.6× | 6× | Speed win | 1 |
 | [hackenbushredblue](hackenbushredblue-benchmark.md) | — | — | — | 6× | Run Time Error | 1 |
 | [islands2](islands2-benchmark.md) | 0.07 s | 1 | 3.71× | 6× | Below target | 1 |
 | [islandurbanism](islandurbanism-benchmark.md) | 0.06 s | 1 | 14.2× | 6× | Speed win | 1 |
